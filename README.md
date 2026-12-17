@@ -10,9 +10,12 @@ It is built for ordinary setups. The camera can be above the screen, beside it, 
 
 ## Quick start
 
-Requires Python 3.9–3.12. From the repository root:
+Requires Python 3.9–3.12.
 
 ```bash
+git clone https://github.com/Kidusr/InterviewVision-AI.git
+cd InterviewVision-AI
+
 python -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
 
