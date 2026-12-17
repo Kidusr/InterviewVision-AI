@@ -1,0 +1,16 @@
+name: interviewvision-ai
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy<2
+  - pip:
+    - torch>=2.2.0
+    - torchvision>=0.17.0
+    - ultralytics>=8.1.0
+    - mediapipe>=1.4.0
+    - opencv-python>=4.8.0
+    - black
+    - flake8

@@ -1,0 +1,12 @@
+# Core
+torch>=2.2.0
+torchvision>=0.17.0
+ultralytics>=8.1.0
+# 1.0.x crashes on macOS (Metal init in the CPU path); 1.4.0 is tested.
+mediapipe>=1.4.0
+opencv-python>=4.8.0
+numpy>=1.24.0,<2.0.0
+
+# Dev
+black
+flake8

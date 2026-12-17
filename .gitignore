@@ -1,0 +1,27 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+# Generated output
+reports/
+tests/test_reports/
+# Downloaded automatically on first run
+models/*.task
+*.part
+# Auto-downloaded by ultralytics on first run (interview_objects_world.pt is built, keep it)
+models/yolo11s.pt
+# Auto-downloaded OpenCV face models
+models/*.onnx
+# Session recordings (--record) and ID photos (--id-photo) contain personal data
+*.mp4
+*.mov
+*.avi
+*.mkv
+/*.jpg
+/*.jpeg
+/*.png
+# Local environment and secrets
+.env
+.env.*

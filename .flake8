@@ -1,0 +1,10 @@
+[flake8]
+max-line-length = 120
+# Conflicts with black's slice formatting
+extend-ignore = E203
+exclude = venv,__pycache__,reports,models
+per-file-ignores =
+    # Embedded HTML/CSS report template
+    analytics/reporter.py: E501
+    # Logging env vars must be set before mediapipe is imported
+    detectors/__init__.py: E402
